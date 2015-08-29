@@ -1,10 +1,10 @@
 Document code:
 **Location:**⋅⋅⋅battleships/Resources/animations/splash.txt
-**Function:**⋅⋅⋅	splash and explosion animation .
-**Location:**⋅⋅⋅battleships/Resources/animations/startup.txt
-**Function:**⋅⋅⋅	SwinGame splash screen animation and sound effect.
-**Location:**⋅⋅⋅battleships/Resources/bundles/FileDialog.txt
-**Function:**⋅⋅⋅	resources that lode by splash
+⋅⋅***Function:**	splash and explosion animation .
+⋅⋅***Location:**battleships/Resources/animations/startup.txt
+**Function:**	SwinGame splash screen animation and sound effect.
+**Location:**battleships/Resources/bundles/FileDialog.txt
+**Function:**	resources that lode by splash
 **Location:**battleships/Resources/bundles/splash.txt
 **Function:**	This loads all of the resourced used by the splash screen
 **Location:**battleships/Resources/panels/FileDialog.txt
