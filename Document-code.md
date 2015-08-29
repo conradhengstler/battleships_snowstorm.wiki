@@ -1,6 +1,6 @@
 #  Document code:
-1.  **Location:**⋅⋅⋅battleships/Resources/animations/splash.txt
-...  **Function:**	splash and explosion animation .
+1.  **Location:**battleships/Resources/animations/splash.txt
++ **Function:**	splash and explosion animation .
 **Location:**battleships/Resources/animations/startup.txt
 **Function:**	SwinGame splash screen animation and sound effect.
 **Location:**battleships/Resources/bundles/FileDialog.txt
