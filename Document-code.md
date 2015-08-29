@@ -1,4 +1,4 @@
-### #  Document code:
+### Document code:
 1. splash.txt
   * **Location:**battleships/Resources/animations/splash.txt
   * **Function:**	splash and explosion animation.
