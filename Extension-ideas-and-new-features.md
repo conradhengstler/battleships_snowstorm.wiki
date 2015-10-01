@@ -8,3 +8,5 @@
 * Add a mute button that is accessible from all screens within the game
 * Add a splash screen with the dev teams logo after the Swingame splash screen
 * Possible mutliplayer features (maybe a bit out of our scope)
+* Make menu font size bigger
+* Add back button during the game.
